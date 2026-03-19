@@ -11,7 +11,7 @@
     An awesome mobile application for the company "BloodMoon".
     <br />
     <br />
-    <a href="https://github.com/{nickname}/{project_name">View Demo</a>
+    <a href="https://github.com/{nickname}/{project_name}">View Demo</a>
     ·
     <a href="https://github.com/{nickname}/{project_name}/issues">Report Bug</a>
     ·
