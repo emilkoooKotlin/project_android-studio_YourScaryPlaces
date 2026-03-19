@@ -1,7 +1,7 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://github.com/{emilkoooKotlin}/{project_name}">
+  <a href="https://github.com/{emilkoooKotlin}/{project_android-studio_YourScaryPlaces}">
     <img src="https://ucarecdn.stepik.net/6a15134d-c94b-4033-a7ae-85b015899228/" alt="Logo">
   </a>
 
@@ -11,11 +11,11 @@
     An awesome mobile application for the company "BloodMoon".
     <br />
     <br />
-    <a href="https://github.com/{nickname}/{project_name}">View Demo</a>
+    <a href="https://github.com/{emilkoooKotlin}/{project_android-studio_YourScaryPlaces}">View Demo</a>
     ·
-    <a href="https://github.com/{nickname}/{project_name}/issues">Report Bug</a>
+    <a href="https://github.com/{emilkoooKotlin}/{project_android-studio_YourScaryPlaces}/issues">Report Bug</a>
     ·
-    <a href="https://github.com/{nickname}/{project_name/issues">Request Feature</a>
+    <a href="https://github.com/{emilkoooKotlin}/{project_android-studio_YourScaryPlaces}/issues">Request Feature</a>
   </p>
 </div>
 
@@ -56,7 +56,7 @@ Modern mobile applications use modern libraries, and therefore we use the best l
 2. Select the menu item "File" -> "New" -> "Project from Version Control"
 3. Clone the repo
    ```sh
-   git clone https://github.com/{nickname}/{project_name}.git
+   git clone https://github.com/{emilkoooKotlin}/{project_android-studio_YourScaryPlaces}.git
    ```
 
 </br>
